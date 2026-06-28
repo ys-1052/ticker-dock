@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "TickerDock",
+  "description": "Lightweight stock watchlist with real-time prices and extended-hours support.",
+  "version": "0.1.0",
+  "permissions": ["storage"],
+  "host_permissions": ["http://localhost:8080/*"],
+  "action": {
+    "default_title": "Open TickerDock",
+    "default_popup": "sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}
